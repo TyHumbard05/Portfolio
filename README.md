@@ -22,8 +22,8 @@ Open http://127.0.0.1:8000/ in a browser. Press Ctrl+C to stop the server. You c
       </figure>
 
 - Update the descriptions and technology tags in each card. Only link repositories that readers can access. Add a second anchor in the project-links container when you have a live demo.
-- Replace the contact placeholders with your public email (a mailto link) and LinkedIn URL. Add verified internship dates and any public details you want to include. Use screenshots clear of credentials and internal project information.
-- Replace assets/ty-humbard-resume.pdf with your finished résumé at the same path. To edit the draft, update resume-draft.html, open it in a browser, and use Print → Save as PDF with browser headers and footers off. Delete the draft HTML from the publishing branch if you no longer need it.
+- Add your public email (a mailto link) and LinkedIn URL to the contact section when available. Add verified internship dates and any public details you want to include. Use screenshots clear of credentials and internal project information.
+- Replace assets/ty-humbard-resume.pdf with your finished résumé at the same path and update both download labels in index.html. To edit the draft, update resume-draft.html, open it in a browser, and use Print → Save as PDF with browser headers and footers off. Delete the draft HTML from the publishing branch if you no longer need it.
 - Edit the title, description, and Open Graph metadata in the head of index.html as needed. After deployment, you can add a canonical URL using the actual Pages address.
 
 ## Project visuals

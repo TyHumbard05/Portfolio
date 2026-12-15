@@ -29,7 +29,7 @@ p { color: var(--muted); }
 .header-inner, .site-footer .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
 .header-inner { min-height: 4.15rem; }
 .brand { color: var(--text); font-size: 1.1rem; font-weight: 750; letter-spacing: -.03em; text-decoration: none; }
-nav ul, .tags, .contact-pending { padding: 0; margin: 0; list-style: none; }
+nav ul, .tags { padding: 0; margin: 0; list-style: none; }
 nav ul { display: flex; gap: clamp(.65rem, 2.6vw, 2rem); }
 nav a, .menu-toggle { display: inline-flex; align-items: center; min-height: 2.75rem; color: var(--muted); font-size: .92rem; font-weight: 600; text-decoration: none; }
 .menu-toggle { padding: 0 .85rem; border: 1px solid var(--line); border-radius: .35rem; background: var(--surface); cursor: pointer; }
@@ -84,7 +84,6 @@ h1 { margin: .4rem 0 .85rem; font-size: clamp(3.65rem, 9.2vw, 8rem); line-height
 .skills-grid dt { font-weight: 700; }
 .skills-grid dd { margin-top: .35rem; color: var(--muted); }
 .contact .profile-grid { align-items: center; }
-.contact-pending { display: flex; flex-wrap: wrap; gap: .3rem 1rem; margin-top: .7rem; font-size: .88rem; color: var(--muted); }
 .site-footer { font-size: .9rem; color: var(--muted); }
 .site-footer .wrap { min-height: 4.15rem; }
 @media (max-width: 840px) {
