@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
-  <meta name="theme-color" content="#0a101d">
-  <meta name="description" content="Ty Humbard is a junior studying computer science at Missouri S&T. Explore his software engineering experience, projects, skills, and résumé.">
+  <meta name="theme-color" content="#12151b">
+  <meta name="description" content="Ty Humbard is a computer science junior at Missouri S&T and an AI/software intern at VictoryXR. Explore his projects in software engineering, applied AI, and Linux infrastructure.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Ty Humbard | Software Engineering Portfolio">
-  <meta property="og:description" content="Computer science at Missouri S&T, software engineering projects, and internship experience.">
+  <meta property="og:description" content="Selected software projects, education, and experience from Ty Humbard, a computer science junior at Missouri S&T.">
   <title>Ty Humbard | Software Engineering Portfolio</title>
   <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./styles.css">
@@ -18,132 +18,163 @@
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">TH</span> Ty Humbard</a>
+      <a class="brand" href="#top">Ty Humbard</a>
       <nav aria-label="Primary">
         <button class="menu-toggle" type="button" aria-controls="nav-links" aria-expanded="false" hidden>Menu</button>
         <ul id="nav-links">
-          <li><a href="#about">About</a></li>
-          <li><a href="#experience">Experience</a></li>
           <li><a href="#projects">Projects</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#about">About</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
     </div>
   </header>
+
   <main id="main" tabindex="-1">
-    <section class="hero" id="top" aria-labelledby="hero-title">
-      <div class="wrap hero-grid">
-        <div class="hero-copy">
-          <p class="eyebrow">Computer science · Missouri S&amp;T</p>
-          <h1 id="hero-title">Ty Humbard<span>.</span></h1>
-          <p class="hero-lede">I’m a computer science junior interested in backend engineering, applied AI, and computer vision.</p>
-          <div class="actions">
-            <a class="button primary" href="#projects">Explore projects</a>
-            <a class="button secondary" href="./assets/ty-humbard-resume.pdf" download>Download résumé</a>
-          </div>
-        </div>
-        <div class="hero-art" aria-hidden="true">
-          <div class="orbit orbit-wide"></div><div class="orbit orbit-tall"></div><div class="orbit orbit-cross"></div>
-          <div class="orbit-core"><span>&lt;/&gt;</span></div>
-          <i class="node node-one"></i><i class="node node-two"></i><i class="node node-three"></i>
+    <section class="hero wrap" id="top" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Computer science · Missouri S&amp;T</p>
+        <h1 id="hero-title">Ty Humbard</h1>
+        <p class="hero-lede">I’m a computer science junior exploring backend engineering, computer vision, and automation. My projects span repair workflows, exercise feedback, and the internship search.</p>
+        <div class="actions">
+          <a class="button primary" href="#projects">Explore my projects</a>
+          <a class="button secondary" href="./assets/ty-humbard-resume.pdf" download>Download résumé</a>
         </div>
       </div>
+      <aside class="hero-summary" aria-label="At a glance">
+        <dl>
+          <div><dt>Internship</dt><dd>AI / Software Intern, VictoryXR</dd></div>
+          <div><dt>Capstone</dt><dd>Team Lead / Systems Engineer, FormSense</dd></div>
+          <div><dt>Expected graduation</dt><dd>May 2028</dd></div>
+        </dl>
+      </aside>
     </section>
 
-    <!-- Edit project cards here. See README.md for the screenshot and link markup. -->
+    <!-- Project cards are edited directly here. See README.md for image and link instructions. -->
     <section class="section wrap" id="projects" aria-labelledby="projects-title">
-      <div class="section-head"><h2 id="projects-title">Featured projects</h2><a href="https://github.com/TyHumbard05">GitHub profile</a></div>
+      <div class="section-head">
+        <h2 id="projects-title">Featured projects</h2>
+        <a class="text-link" href="https://github.com/TyHumbard05">GitHub profile</a>
+      </div>
       <div class="projects-grid">
-        <article class="project lead-project">
-          <div class="project-media media-form"><div class="media-symbol" aria-hidden="true">⌖</div><span>Screenshot pending</span></div>
+        <article class="project" id="circuittrack">
+          <figure class="project-media circuit-media">
+            <a href="./assets/circuittrack.webp" aria-label="Open full CircuitTrack dashboard screenshot">
+              <img src="./assets/circuittrack.webp" width="1400" height="972" alt="CircuitTrack dashboard with repair jobs, inventory alerts, and a status breakdown using sample data" decoding="async">
+            </a>
+            <figcaption>Dashboard screenshot · sample data</figcaption>
+          </figure>
+          <div class="project-body">
+            <p class="eyebrow">Solo database project</p>
+            <h3>CircuitTrack</h3>
+            <p>A repair-shop app that connects customer records, devices, jobs, diagnostics, and inventory from intake through completion.</p>
+            <p class="project-detail">Recording a part on a repair deducts stock in the same transaction and saves the price charged at the time. Later price changes leave past repair totals intact.</p>
+            <ul class="tags" aria-label="Technology stack"><li>React</li><li>FastAPI</li><li>PostgreSQL</li><li>SQLAlchemy</li></ul>
+            <div class="project-links"><a class="text-link" href="https://github.com/TyHumbard05/CircuitTrack" aria-label="CircuitTrack on GitHub">View repository</a></div>
+          </div>
+        </article>
+        <article class="project" id="formsense">
+          <figure class="project-media">
+            <img src="./assets/formsense.webp" width="1200" height="660" alt="FormSense concept diagram showing a camera frame with pose landmarks and the planned progression from landmarks to joint angles and form feedback" decoding="async">
+            <figcaption>Planned pose analysis · diagram</figcaption>
+          </figure>
           <div class="project-body">
             <p class="eyebrow">Missouri S&amp;T capstone</p>
             <h3>FormSense</h3>
-            <p>An Android capstone exploring camera-based exercise form feedback. The prototype uses simulated posture analysis to test repetition counting, feedback, and session history while pose tracking is in development.</p>
+            <p>An Android exercise coach prototype. I lead the team and work on systems engineering as we explore camera-based feedback for movements such as squats.</p>
+            <p class="project-detail">The current app uses simulated posture analysis to test rep counting, feedback, and session history while the team develops pose tracking.</p>
             <ul class="tags" aria-label="Technology stack"><li>Kotlin</li><li>Jetpack Compose</li><li>CameraX</li><li>Room</li></ul>
-            <div class="project-links"><a href="https://github.com/TyHumbard05/FormSense" aria-label="FormSense on GitHub">GitHub repository</a></div>
+            <div class="project-links"><a class="text-link" href="https://github.com/TyHumbard05/FormSense" aria-label="FormSense on GitHub">View repository</a></div>
           </div>
         </article>
-        <article class="project">
-          <div class="project-media media-apply"><div class="media-symbol" aria-hidden="true">▤</div><span>Screenshot pending</span></div>
+        <article class="project" id="applyagent">
+          <figure class="project-media">
+            <img src="./assets/applyagent.webp" width="1200" height="660" alt="ApplyAgent workflow diagram showing job boards, public feeds, and saved alerts passing through preference scoring into a review queue" loading="lazy" decoding="async">
+            <figcaption>Job discovery and review · workflow diagram</figcaption>
+          </figure>
           <div class="project-body">
+            <p class="eyebrow">Personal software project</p>
             <h3>ApplyAgent</h3>
-            <p>Project description pending.</p>
-            <ul class="tags" aria-label="Technology stack"><li>Stack pending</li></ul>
-            <div class="project-links"><span>GitHub link pending</span></div>
+            <p>An internship and entry-level job tracker that gathers listings from public feeds, saved-search alerts, and supported job boards.</p>
+            <p class="project-detail">It ranks listings against local preferences and keeps them in a review queue. The default dry-run mode lets me inspect the workflow before taking action.</p>
+            <ul class="tags" aria-label="Technology stack"><li>Python</li><li>FastAPI</li><li>React</li><li>Docker Compose</li></ul>
+            <div class="project-links"><span>Private repository</span></div>
           </div>
         </article>
-        <article class="project">
-          <div class="project-media media-circuit"><div class="media-symbol" aria-hidden="true">⌁</div><span>Screenshot pending</span></div>
+        <article class="project" id="lead-generation">
+          <figure class="project-media">
+            <img src="./assets/lead-generation.webp" width="1200" height="660" alt="Website verification diagram showing business details used to find and score candidate sites, with ambiguous results sent to human review" loading="lazy" decoding="async">
+            <figcaption>Website verification · workflow diagram</figcaption>
+          </figure>
           <div class="project-body">
-            <h3>CircuitTrack</h3>
-            <p>Project description pending.</p>
-            <ul class="tags" aria-label="Technology stack"><li>Stack pending</li></ul>
-            <div class="project-links"><a href="https://github.com/TyHumbard05/CircuitTrack" aria-label="CircuitTrack on GitHub">GitHub repository</a></div>
-          </div>
-        </article>
-        <article class="project">
-          <div class="project-media media-ai"><div class="media-symbol" aria-hidden="true">◇</div><span>Screenshot pending</span></div>
-          <div class="project-body">
+            <p class="eyebrow">Search and verification API</p>
             <h3>AI Lead Generation Agent</h3>
-            <p>Researches candidate websites for businesses and checks each match against evidence such as phone numbers and addresses. Ambiguous results go to human review.</p>
+            <p>A FastAPI service that searches for a business’s website and scores candidate domains against details such as its phone number and address.</p>
+            <p class="project-detail">Ambiguous matches stay inconclusive. Only a human reviewer can confirm that a business has no website.</p>
             <ul class="tags" aria-label="Technology stack"><li>Python</li><li>FastAPI</li><li>Brave Search API</li></ul>
-            <div class="project-links"><a href="https://github.com/TyHumbard05/ai-lead-generation-agent" aria-label="AI Lead Generation Agent on GitHub">GitHub repository</a></div>
+            <div class="project-links"><a class="text-link" href="https://github.com/TyHumbard05/ai-lead-generation-agent" aria-label="AI Lead Generation Agent on GitHub">View repository</a></div>
           </div>
         </article>
-        <article class="project">
-          <div class="project-media media-server"><div class="media-symbol" aria-hidden="true">&gt;_</div><span>Screenshot pending</span></div>
+        <article class="project wide-project" id="home-server">
+          <figure class="project-media server-media">
+            <img src="./assets/home-server.webp" width="1200" height="660" alt="Illustration of a compact computer and network switch on a shelf" loading="lazy" decoding="async">
+            <figcaption>Representative home lab · generated image</figcaption>
+          </figure>
           <div class="project-body">
+            <p class="eyebrow">Personal infrastructure</p>
             <h3>Linux Home Server</h3>
-            <p>A personal Linux server. Hosted services and setup details are pending.</p>
-            <ul class="tags" aria-label="Technology stack"><li>Linux</li><li>Additional tools pending</li></ul>
-            <div class="project-links"><span>GitHub link pending</span></div>
+            <p>My Ubuntu home lab gives me a place to test how my projects run outside my development environment.</p>
+            <p class="project-detail">I use Docker Compose to run application services, SSH for remote access, and Ollama for local model experiments.</p>
+            <ul class="tags" aria-label="Technology stack"><li>Ubuntu</li><li>Docker Compose</li><li>SSH</li><li>Ollama</li></ul>
           </div>
         </article>
       </div>
     </section>
 
-    <section class="section about-section" id="about" aria-labelledby="about-title">
-      <div class="wrap about-grid">
-        <div>
-          <h2 id="about-title">About me</h2>
-          <p>I’m a junior at Missouri University of Science and Technology. I’m seeking software engineering and computer science internships where I can contribute to backend development, automation, or applied AI.</p>
-        </div>
-        <div id="education">
-          <h2>Education</h2>
-          <h3>Missouri University of Science and Technology</h3>
-          <p>B.S. in Computer Science · Expected May 2028</p>
-          <p>Minor in Computer Engineering</p>
-        </div>
+    <section class="section section-band" id="experience" aria-labelledby="experience-title">
+      <div class="wrap profile-grid">
+        <h2 id="experience-title">Experience</h2>
+        <article>
+          <h3>VictoryXR</h3>
+          <p class="role">AI / Software Intern</p>
+          <p>I worked with AI-focused platforms including ARES and HoloTutor. My internship gave me hands-on experience with agent workflows and automation, along with the APIs and Linux tools that support them.</p>
+        </article>
       </div>
     </section>
 
-    <section class="section wrap" id="experience" aria-labelledby="experience-title">
-      <h2 id="experience-title">Professional experience</h2>
-      <article class="experience-card">
-        <div><h3>VictoryXR</h3><p class="role">AI / Software Intern</p></div>
-        <p>Worked with AI-focused platforms and gained hands-on experience with AI agent workflows, automation, APIs, and Linux development tools.</p>
-      </article>
+    <section class="section wrap profile-grid" id="about" aria-labelledby="about-title">
+      <div>
+        <h2 id="about-title">About me</h2>
+        <p>I’m a junior at Missouri S&amp;T. I’m looking for an internship where I can build and test backend software, work with databases, or develop computer vision features.</p>
+      </div>
+      <div id="education">
+        <h3>Education</h3>
+        <p class="school">Missouri University of Science and Technology</p>
+        <p>B.S. Computer Science · Expected May 2028<br>Minor in Computer Engineering</p>
+        <p>APEX AI micro-credential</p>
+      </div>
     </section>
 
     <section class="section wrap skills-section" id="skills" aria-labelledby="skills-title">
       <h2 id="skills-title">Technical skills</h2>
-      <div class="skills-grid">
-        <div><h3>Languages</h3><ul class="tags"><li>Python</li><li>C++</li><li>C</li><li>SQL</li></ul></div>
-        <div><h3>Web and backend</h3><ul class="tags"><li>FastAPI</li><li>React</li><li>Node.js</li><li>REST APIs</li></ul></div>
-        <div><h3>AI and computer vision</h3><ul class="tags"><li>AI agents</li><li>OpenCV</li><li>MediaPipe</li><li>Pose estimation</li></ul></div>
-        <div><h3>Development tools</h3><ul class="tags"><li>Git</li><li>GitHub</li><li>Linux</li><li>Docker</li></ul></div>
-      </div>
+      <dl class="skills-grid">
+        <div><dt>Languages</dt><dd>Python, Kotlin, C++, C, SQL</dd></div>
+        <div><dt>Web and databases</dt><dd>FastAPI, React, REST APIs, PostgreSQL, SQLAlchemy, SQLite</dd></div>
+        <div><dt>AI and computer vision</dt><dd>AI agents, OpenCV, MediaPipe, pose estimation</dd></div>
+        <div><dt>Development tools</dt><dd>Git, GitHub Actions, Linux, Docker Compose</dd></div>
+      </dl>
     </section>
 
-    <section class="section wrap" id="contact" aria-labelledby="contact-title">
-      <div class="contact-card">
-        <div><h2 id="contact-title">Get in touch</h2><p>I am interested in software engineering and computer science internship opportunities.</p></div>
-        <div class="contact-actions">
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap profile-grid">
+        <div><h2 id="contact-title">Contact</h2><p>I’m open to software engineering and computer science internships.</p></div>
+        <div>
           <div class="actions">
             <a class="button primary" href="https://github.com/TyHumbard05">GitHub</a>
             <a class="button secondary" href="./assets/ty-humbard-resume.pdf" download>Download résumé</a>
           </div>
+          <!-- Replace with verified public contact links before sharing the portfolio. -->
           <ul class="contact-pending"><li>Email pending</li><li>LinkedIn URL pending</li></ul>
         </div>
       </div>

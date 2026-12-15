@@ -13,7 +13,7 @@ Open http://127.0.0.1:8000/ in a browser. Press Ctrl+C to stop the server. You c
 ## Update content
 
 - Edit index.html for the introduction, experience, education, skills, contact, and featured projects. Each project has a self-contained article, accessible without JavaScript.
-- Replace a screenshot placeholder with a figure containing an image. Save compressed images in assets, supply meaningful alt text and the actual image dimensions, and use lazy loading for below-the-fold screenshots. Example:
+- Update each project figure with an approved screenshot or a clearly labeled visual. Save compressed images in assets, supply meaningful alt text and the actual image dimensions, add a figcaption, and use lazy loading for below-the-fold images. Example:
 
       <figure>
         <img src="./assets/formsense.webp" width="1280" height="720"
@@ -21,10 +21,16 @@ Open http://127.0.0.1:8000/ in a browser. Press Ctrl+C to stop the server. You c
              loading="lazy" decoding="async">
       </figure>
 
-- Update the descriptions and technology tags in each card. Replace pending GitHub text with the public repository link. Add a second anchor in the project-links container when you have a live demo.
+- Update the descriptions and technology tags in each card. Only link repositories that readers can access. Add a second anchor in the project-links container when you have a live demo.
 - Replace the contact placeholders with your public email (a mailto link) and LinkedIn URL. Add verified internship dates and any public details you want to include. Use screenshots clear of credentials and internal project information.
 - Replace assets/ty-humbard-resume.pdf with your finished résumé at the same path. To edit the draft, update resume-draft.html, open it in a browser, and use Print → Save as PDF with browser headers and footers off. Delete the draft HTML from the publishing branch if you no longer need it.
 - Edit the title, description, and Open Graph metadata in the head of index.html as needed. After deployment, you can add a canonical URL using the actual Pages address.
+
+## Project visuals
+
+- CircuitTrack uses the dashboard capture from the course project report. It shows fictional demonstration data. The screenshot opens at full size when selected.
+- FormSense, ApplyAgent, and AI Lead Generation Agent use editorial diagrams of their documented workflows. FormSense shows the planned analysis pipeline.
+- Linux Home Server uses a representative generated image. Replace it with a photo of your setup when available.
 
 ## Deploy to GitHub Pages
 
@@ -35,3 +41,4 @@ Open http://127.0.0.1:8000/ in a browser. Press Ctrl+C to stop the server. You c
 5. Check the deployed navigation, screenshots, contact links, and résumé download. Future pushes to main update the site.
 
 [GitHub Pages publishing source documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
+
